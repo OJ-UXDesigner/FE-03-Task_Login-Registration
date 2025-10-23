@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login & Registration</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="auth">
+      <section class="auth-card">
+        <!-- Visual / brand side -->
+        <aside class="auth-visual">
+          <div class="auth-visual-inner">
+            <div>
+              <div class="kicker">Welcome</div>
+              <h2 class="visual-headline">
+                Your next great trip starts with an account.
+              </h2>
+              <p class="visual-sub">
+                Save itineraries, sync across devices, and check out in a flash.
+              </p>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Forms side -->
+        <div class="auth-panel">
+          <!-- Tabs (CSS only) -->
+          <div class="tabs">
+            <input type="radio" name="tabs" id="tab-login" checked />
+            <input type="radio" name="tabs" id="tab-signup" />
+            <div class="tab-list" role="tablist" aria-label="Account">
+              <label
+                class="tab"
+                for="tab-login"
+                role="tab"
+                aria-controls="panel-login"
+                >Log in</label
+              >
+              <label
+                class="tab"
+                for="tab-signup"
+                role="tab"
+                aria-controls="panel-signup"
+                >Sign up</label
+              >
+            </div>
+
+            <!-- LOGIN -->
+            <section
+              id="panel-login"
+              class="panel panel-login"
+              role="tabpanel"
+              aria-labelledby="tab-login"
+            >
+              <form class="form" action="#" method="post" novalidate>
+                <div class="field">
+                  <input
+                    class="input"
+                    id="login-email"
+                    name="email"
+                    type="email"
+                    placeholder=" "
+                    required
+                    autocomplete="email"
+                    inputmode="email"
+                  />
+                  <label class="label" for="login-email">Email</label>
+                  <p class="help">
+                    Use the email associated with your account.
+                  </p>
+                </div>
+
+                <div class="field">
+                  <input
+                    class="input"
+                    id="login-password"
+                    name="password"
+                    type="password"
+                    placeholder=" "
+                    required
+                    autocomplete="current-password"
+                    minlength="8"
+                  />
+                  <label class="label" for="login-password">Password</label>
+                  <p class="help">
+                    <a class="link" href="#">Forgot your password?</a>
+                  </p>
+                </div>
+
+                <div class="row">
+                  <label class="checkbox">
+                    <input type="checkbox" name="remember" />
+                    <span>Remember me</span>
+                  </label>
+                </div>
+
+                <button class="btn block" type="submit">Log in</button>
+
+                <div class="alt" aria-label="Alternative sign in">
+                  <a href="#" class="alt-btn" aria-label="Continue with Google"
+                    ><div class="login-icon">
+                      <img src="./images/google-logo.svg" alt="">
+                    </div>
+                    Continue with Google</a
+                  >
+                  <a href="#" class="alt-btn" aria-label="Continue with Apple"
+                    ><div class="login-icon">
+                      <img src="./images/apple-logo.svg" alt="">
+                    </div>Continue with Apple</a
+                  >
+                </div>
+              </form>
+            </section>
+
+            <!-- SIGN UP -->
+            <section
+              id="panel-signup"
+              class="panel panel-signup"
+              role="tabpanel"
+              aria-labelledby="tab-signup"
+            >
+              <form class="form" action="#" method="post" novalidate>
+                <div class="field">
+                  <input
+                    class="input"
+                    id="su-name"
+                    name="name"
+                    type="text"
+                    placeholder=" "
+                    required
+                    autocomplete="name"
+                  />
+                  <label class="label" for="su-name">Full name</label>
+                  <p class="help">Use your real name for booking documents.</p>
+                </div>
+
+                <div class="field">
+                  <input
+                    class="input"
+                    id="su-email"
+                    name="email"
+                    type="email"
+                    placeholder=" "
+                    required
+                    autocomplete="email"
+                    inputmode="email"
+                  />
+                  <label class="label" for="su-email">Email</label>
+                  <p class="help">We’ll send confirmations here.</p>
+                </div>
+
+                <div class="field">
+                  <input
+                    class="input"
+                    id="su-password"
+                    name="password"
+                    type="password"
+                    placeholder=" "
+                    required
+                    autocomplete="new-password"
+                    minlength="8"
+                    pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[^\w\s]).{8,}$"
+                    title="Use at least 8 characters, including uppercase, lowercase, a number, and a symbol."
+                  />
+                  <label class="label" for="su-password">Create password</label>
+                  <p class="help">
+                    Min 8 chars · upper & lower · number · symbol
+                  </p>
+                </div>
+
+                <div class="row">
+                  <label class="checkbox">
+                    <input type="checkbox" required />
+                    <span
+                      >I agree to the <a class="link" href="#">Terms</a> &
+                      <a class="link" href="#">Privacy</a></span
+                    >
+                  </label>
+                </div>
+
+                <button class="btn block" type="submit">Create account</button>
+                <button
+                  class="btn secondary block"
+                  type="button"
+                  onclick="location.hash='#tab-login'"
+                >
+                  I already have an account
+                </button>
+              </form>
+            </section>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
